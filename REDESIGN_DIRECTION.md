@@ -32,11 +32,11 @@ The Lovable project has a React + TypeScript + TanStack Start foundation, Tailwi
 
 ## Content integrity rules
 Do not publish invented employers, job titles, testimonials, client names, project outcomes, percentages, awards, email addresses or social URLs. Confirmed material available for the first draft:
-- The user coordinated development of government payroll and payslip systems at Sierra Leone's Ministry of Finance during 2023–2026.
-- The user participated in monthly payroll dataset analysis and report preparation before payment rollout.
-- Education: Bachelor's degree in International Business and Trade (Second Class Lower / 2:2), plus a Software Engineering certificate.
+- The user supported coordination during the development of government financial management systems and ICT operations at Sierra Leone's Ministry of Finance during 2023–2026.
+- The user participated in financial dataset analysis and report preparation to support operational decisions.
+- Education: Bachelor's degree in Software Engineering (Second Class Lower / 2:2), plus a professional certificate in Business and Data Analytics.
 - EduBridge Africa has been prototyped and should be labelled prototype / in development unless launch status is confirmed.
-- Delight Ventures and related ventures should be labelled as founder initiatives, concepts or prototypes according to their actual status—not described as deployed products without evidence.
+- Delight Ventures is the user's company and parent company overseeing its service offerings and portfolio of ventures. It should be represented as the company, not as one of the user's individual ventures. Related ventures should be labelled according to their actual status—not described as deployed products without evidence.
 
 ## Implementation sequence
 1. Preserve the existing project and create the redesign on a dedicated feature branch.

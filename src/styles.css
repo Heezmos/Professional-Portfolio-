@@ -17,3 +17,19 @@
 
 .hero-portrait{width:85%;height:90%;object-fit:cover;object-position:center 24%;display:block;box-shadow:0 24px 70px rgba(0,0,0,.28);}
 @media(max-width:650px){.hero-portrait{width:82%;height:90%;object-position:center 22%;}}
+
+
+/* Three-format CV download section */
+.cv-section{background:#11110f;color:var(--paper)}
+.cv-list{border-top:1px solid var(--line)}
+.cv-card{display:grid;grid-template-columns:55px 1fr auto;gap:25px;align-items:center;padding:30px 12px;border-bottom:1px solid var(--line);transition:background .25s,padding .25s}
+.cv-card:hover{background:#191815;padding-inline:22px}
+.cv-number{font:10px var(--mono);color:var(--orange);align-self:start;padding-top:8px}
+.cv-copy>p{font:8px var(--mono);letter-spacing:.11em;color:var(--orange);margin:0 0 10px}
+.cv-copy h3{font-size:clamp(21px,2.5vw,30px);font-weight:500;letter-spacing:-.04em;margin:0 0 8px}
+.cv-copy>span{font-size:12px;line-height:1.7;color:#a6a29a}
+.cv-card>a{display:inline-flex;align-items:center;gap:20px;padding:14px 17px;border:1px solid rgba(240,238,232,.25);font:8px var(--mono);letter-spacing:.09em;white-space:nowrap;transition:background .2s,border-color .2s}
+.cv-card>a:hover{background:var(--orange);border-color:var(--orange);color:#17110e}
+.cv-card>a b{font-size:17px;color:var(--orange)}
+.cv-card>a:hover b{color:#17110e}
+@media(max-width:650px){.cv-card{grid-template-columns:28px 1fr;gap:12px;padding:23px 0}.cv-card>a{grid-column:2;justify-self:start;margin-top:8px}.cv-copy>span{font-size:11px}}

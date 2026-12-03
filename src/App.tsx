@@ -123,7 +123,7 @@ function App() {
 
         <section className="section-wrap intro-section" id="about">
           <Reveal><p className="eyebrow">01 / THE THROUGH-LINE</p><h2>I connect the dots between <em>how business works</em> and what technology can make possible.</h2></Reveal>
-          <Reveal delay={100}><div className="intro-aside"><p>My background combines international business and trade with software engineering and hands-on experience supporting digital systems and payroll data work. I enjoy understanding the real problem before deciding what to build.</p><a className="text-link" href="#journey">Explore my journey <span>↘</span></a></div></Reveal>
+          <Reveal delay={100}><div className="intro-aside"><p>My background combines software engineering with business and data analytics, alongside hands-on experience supporting digital systems and payroll data work. I enjoy understanding the real problem before deciding what to build.</p><a className="text-link" href="#journey">Explore my journey <span>↘</span></a></div></Reveal>
         </section>
 
         <section className="capabilities section-wrap" id="capabilities">
@@ -140,7 +140,7 @@ function App() {
           <div className="section-heading"><div><p className="eyebrow">04 / EXPERIENCE & LEARNING</p><h2>Grounded in work.<br /><em>Growing by design.</em></h2></div><p className="section-note">A developing professional journey across business, systems and technology.</p></div>
           <div className="journey-grid">
             <Reveal><div className="timeline-item"><span className="timeline-date">2023 — 2026</span><div><h3>Payroll & Payslip Systems</h3><p className="timeline-org">Ministry of Finance · Sierra Leone</p><p>Coordinated activities during the development of government payroll and payslip systems, and contributed to monthly payroll dataset analysis and report preparation before payment rollout.</p><span className="timeline-label">PROJECT COORDINATION / DATA ANALYSIS</span></div></div></Reveal>
-            <Reveal delay={120}><div className="education-card"><p className="eyebrow">EDUCATION</p><h3>International Business & Trade</h3><p>Bachelor's degree · Second Class Lower (2:2)</p><div className="education-line" /><h3>Software Engineering</h3><p>Professional certificate</p></div></Reveal>
+            <Reveal delay={120}><div className="education-card"><p className="eyebrow">EDUCATION</p><h3>Software Engineering</h3><p>Bachelor's degree · Second Class Lower (2:2)</p><div className="education-line" /><h3>Business & Data Analytics</h3><p>Professional certificate</p></div></Reveal>
           </div>
         </section>
 

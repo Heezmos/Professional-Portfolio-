@@ -5,7 +5,7 @@ Place the original, authentic product screenshots in this directory using these 
 | Project | Screenshot files |
 |---|---|
 | Ecofarms | `ecofarms-01.webp`, `ecofarms-02.webp`, `ecofarms-03.webp` |
-| Delight Holdings | `delight-holdings-01.webp`, `delight-holdings-02.webp`, `delight-holdings-03.webp` |
+| Delight Ventures | `delight-ventures-01.webp`, `delight-ventures-02.webp`, `delight-ventures-03.webp` |
 | E-School Management | `e-school-01.webp`, `e-school-02.webp`, `e-school-03.webp` |
 | EZGo | `ezgo-01.webp`, `ezgo-02.webp`, `ezgo-03.webp` |
 
